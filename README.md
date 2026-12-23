@@ -22,7 +22,7 @@
   <a href="#screenshots"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-themes.svg"><img src="docs/badges/light/pill-themes.svg" alt="4 macOS Themes" height="44"></picture></a>
   <a href="#features"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-apps.svg"><img src="docs/badges/light/pill-apps.svg" alt="19+ Native Apps" height="44"></picture></a>
   <a href="#siri-with-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-siri.svg"><img src="docs/badges/light/pill-siri.svg" alt="Siri with AI" height="44"></picture></a>
-  <a href="#features"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-lang.svg"><img src="docs/badges/light/pill-lang.svg" alt="13 Languages" height="44"></picture></a>
+  <a href="#features"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-lang.svg"><img src="docs/badges/light/pill-lang.svg" alt="15 Languages" height="44"></picture></a>
 </p>
 
 <p align="center">
@@ -34,6 +34,8 @@
   <a href="https://www.supportkori.com/arafathrahman"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/btn-supportkori.svg"><img src="docs/badges/light/btn-supportkori.svg" alt="Support via SupportKori" height="48"></picture></a>
   <a href="#support-the-project"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/btn-redotpay.svg"><img src="docs/badges/light/btn-redotpay.svg" alt="Support via RedotPay 1965421414" height="48"></picture></a>
 </p>
+
+<p align="center"><a href="README.md">English</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a></p>
 
 <p align="center">
   <a href="https://github.com/smartworldarafath/WacOS/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/WacOS/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
@@ -62,7 +64,7 @@ and under 1% CPU on a 3440×1440 desktop.
 | **Built-in Apps** | 19+ native apps (Finder, System Settings, Activity Monitor, Terminal, Calculator, Notes, Reminders, Calendar, TextEdit, Preview, Photos, Music, QuickTime Player, Clock, Weather, Contacts, Time Machine, Screenshot, Force Quit) |
 | **AI Integration** | Siri with AI (`Win+S`) + Notes Writing Tools (Gemini, OpenAI, Claude, Groq, OpenRouter, Mistral, DeepSeek, Grok, Ollama, LM Studio) |
 | **Resource Footprint** | ~750 MB RAM, <1% CPU at idle (3440×1440 benchmark) |
-| **UI Languages** | 13 languages |
+| **UI Languages** | 15 languages |
 | **Source & Mirrors** | [Project Website](https://smartworldarafath.github.io/WacOS/) · [GitHub (`WacOS_2.0`)](https://github.com/the-anonymous-vigilante/WacOS_2.0) · [Codeberg](https://codeberg.org/smartworldarafath/WacOS) · [Bitbucket](https://bitbucket.org/smartworldarafath/wacos) |
 
 https://github.com/user-attachments/assets/02e58b90-9ccb-4b63-852a-8c0ebd2c3375
@@ -190,8 +192,8 @@ themes).
   Notification Center widgets) and the **menu bar** (show it on every display or only the main one).
 - **Calendar** with your country's holidays and Monday/Sunday start, **Weather** with any city as your location,
   **Clock** with custom cities and alarms.
-- **13 languages**: English (default), Portuguese, Spanish, French, German, Italian, Japanese, Chinese, Korean,
-  Russian, Polish, Turkish and Vietnamese (System Settings > General > Language). Dates follow the language too.
+- **15 languages**: English (default), Portuguese, Spanish, French, German, Italian, Japanese, Simplified Chinese,
+  Traditional Chinese (Taiwan), Korean, Russian, Polish, Turkish, Vietnamese and Arabic (System Settings > General > Language). Dates follow the language too.
 
 ## Siri with AI
 
